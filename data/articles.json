@@ -2,6 +2,7 @@
   {
     "id": "astrologicamente",
     "category": "tradition",
+    "published": "2026-11-19",
     "art": "chart",
     "pt": {
       "title": "O que é Astrologia?",
@@ -17,6 +18,7 @@
   {
     "id": "simbologia",
     "category": "symbols",
+    "published": "2026-12-01",
     "art": "sun",
     "pt": {
       "title": "Simbologia e a Astrologia",
@@ -32,6 +34,7 @@
   {
     "id": "jardim-a-noite",
     "category": "notes",
+    "published": "2026-11-18",
     "art": "garden",
     "pt": {
       "title": "Um jardim para olhar a Lua",
@@ -45,8 +48,9 @@
     }
   },
   {
-    "id": "astrologicamente",
+    "id": "onde-tudo-comecou",
     "category": "tradition",
+    "published": "2026-12-01",
     "art": "chart",
     "pt": {
       "title": "Onde tudo começou",

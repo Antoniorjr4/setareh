@@ -17,9 +17,9 @@ Em **Settings → Pages**, escolha **Deploy from a branch**, selecione **main** 
 
 ## Rotina da autora
 
-Use **Área da autora** no rodapé para entrar no Pages CMS. Em **Caderno · artigos**, acrescente um item, escolha uma das três capas, preencha os campos em português e inglês e salve. Use um identificador exclusivo, com letras minúsculas e hífens, e conserve-o nas edições para que os links continuem funcionando. A ordem da lista define a ordem na página. As categorias são tradição (tradition), símbolos (symbols) e reflexões (notes). A autora também pode editar respostas em **Perguntas e respostas**.
+Use **Área da autora** no rodapé para entrar no Pages CMS. Em **Caderno · artigos**, acrescente um item, informe a data de publicação, escolha uma das três capas, preencha os campos em português e inglês e salve. Use um identificador exclusivo, com letras minúsculas e hífens, e conserve-o nas edições para que os links continuem funcionando. A data organiza automaticamente o acervo; a ordem manual da lista não interfere mais na página. As categorias são tradição (tradition), símbolos (symbols) e reflexões (notes). A autora também pode editar respostas em **Perguntas e respostas**.
 
-Os campos de texto aceitam texto simples. Uma linha em branco separa os parágrafos. Os visitantes podem abrir um artigo e compartilhar o endereço da barra do navegador. A escolha de idioma acompanha o link quando feita pelo seletor PT/EN.
+Os campos de texto aceitam texto simples. Uma linha em branco separa os parágrafos. Os visitantes podem buscar palavras no acervo, filtrar por categoria, alternar entre textos mais recentes e mais antigos e carregar novos grupos de artigos sem perder os anteriores. Cada artigo mantém um endereço próprio que pode ser compartilhado. A escolha de idioma acompanha o link quando feita pelo seletor PT/EN.
 
 ## Correspondência e consultas
 
