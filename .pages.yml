@@ -1,3 +1,18 @@
+media:
+- name: article_images
+  label: Imagens do caderno
+  icon: Image01
+  input: assets/uploads
+  output: assets/uploads
+  categories:
+  - image
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - avif
+  rename: safe
 content:
 - name: articles
   label: Caderno · artigos
@@ -25,14 +40,28 @@ content:
     required: true
     description: A data organiza os textos do mais recente para o mais antigo.
   - name: art
-    label: Ilustração de capa
+    label: Ilustração clássica (opcional)
     type: select
+    description: Use uma das três ilustrações do site quando não enviar uma imagem nova acima.
     options:
       values:
       - chart
       - sun
       - garden
-    required: true
+  - name: image
+    label: Imagem nova de capa (opcional)
+    type: image
+    description: Envie uma imagem do celular ou escolha uma já enviada. Ela substitui a ilustração clássica neste texto.
+    options:
+      media: article_images
+      path: assets/uploads
+      rename: safe
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
   - name: pt
     label: Português
     type: object

@@ -13,7 +13,7 @@ const categories=['all','tradition','symbols','notes'];
 const sections={inicio:'home',caderno:'notebook',perguntas:'questions',consultas:'sessions'};
 const t=key=>copy[lang][key];
 const interpolate=(key,values)=>Object.entries(values).reduce((text,[name,value])=>text.replace('{'+name+'}',value),t(key));
-const imageFor=a=>'assets/'+(['chart','sun','garden'].includes(a.art)?a.art:'chart')+'.webp';
+const imageFor=a=>{const uploaded=String(a.image||'').trim().replace(/^\/+/, '');return uploaded.startsWith('assets/uploads/')?uploaded:'assets/'+(['chart','sun','garden'].includes(a.art)?a.art:'chart')+'.webp'};
 const paragraphs=value=>String(value||'').split(/\n\s*\n/).map(p=>'<p>'+esc(p)+'</p>').join('');
 const dateValue=a=>/^\d{4}-\d{2}-\d{2}$/.test(a.published||'')?a.published:'1970-01-01';
 const formatDate=value=>new Intl.DateTimeFormat(lang==='pt'?'pt-BR':'en',{day:'2-digit',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
@@ -30,7 +30,7 @@ function render(){
  const shown=rows.slice(0,visible);
  $('#cards').innerHTML=shown.map(a=>{
   const p=a[lang], mins=Math.max(1,Math.ceil(p.body.trim().split(/\s+/).length/190));
-  return '<a class="card" href="#post/'+encodeURIComponent(a.id)+'"><div class="cover"><img src="'+imageFor(a)+'" alt="" loading="lazy"></div><div class="meta">'+esc(t(a.category)||t('notes'))+' <span> · <time datetime="'+dateValue(a)+'">'+esc(formatDate(dateValue(a)))+'</time> · '+mins+' '+t('read')+'</span></div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p></a>';
+  return '<a class="card" href="#post/'+encodeURIComponent(a.id)+'"><div class="cover"><img src="'+esc(imageFor(a))+'" alt="" loading="lazy"></div><div class="meta">'+esc(t(a.category)||t('notes'))+' <span> · <time datetime="'+dateValue(a)+'">'+esc(formatDate(dateValue(a)))+'</time> · '+mins+' '+t('read')+'</span></div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p></a>';
  }).join('')||(ready?'<p class="empty">'+t('empty')+'</p>':'');
  $('#articleCount').textContent=ready?(rows.length===1?t('oneArticle'):interpolate('manyArticles',{count:rows.length})):'';
  $('#loadMore').hidden=shown.length>=rows.length;
@@ -44,7 +44,7 @@ function showPanel(html){$('#panelBody').innerHTML=html;if(!$('#panel').open)$('
 function route(){
  menu(false);activateNav();
  if(location.hash.startsWith('#post/')&&ready){
-  const a=articles.find(x=>'#post/'+encodeURIComponent(x.id)===location.hash),p=a?.[lang];showPanel(p?'<div class="eyebrow">'+esc(t(a.category))+'</div><h2 id="dialogTitle">'+esc(p.title)+'</h2><p class="post-date">'+t('published')+' <time datetime="'+dateValue(a)+'">'+esc(formatDate(dateValue(a)))+'</time></p><img class="dialog-cover" src="'+imageFor(a)+'" alt="">'+paragraphs(p.body)+'<a class="btn ink" href="#caderno">'+t('back')+'</a>':'<h2 id="dialogTitle">'+t('noPost')+'</h2>');
+  const a=articles.find(x=>'#post/'+encodeURIComponent(x.id)===location.hash),p=a?.[lang];showPanel(p?'<div class="eyebrow">'+esc(t(a.category))+'</div><h2 id="dialogTitle">'+esc(p.title)+'</h2><p class="post-date">'+t('published')+' <time datetime="'+dateValue(a)+'">'+esc(formatDate(dateValue(a)))+'</time></p><img class="dialog-cover" src="'+esc(imageFor(a))+'" alt="">'+paragraphs(p.body)+'<a class="btn ink" href="#caderno">'+t('back')+'</a>':'<h2 id="dialogTitle">'+t('noPost')+'</h2>');
  }else if($('#panel').open)$('#panel').close();
 }
 const validEmail=()=>/^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(site.email||'');

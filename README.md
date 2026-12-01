@@ -17,7 +17,9 @@ Em **Settings → Pages**, escolha **Deploy from a branch**, selecione **main** 
 
 ## Rotina da autora
 
-Use **Área da autora** no rodapé para entrar no Pages CMS. Em **Caderno · artigos**, acrescente um item, informe a data de publicação, escolha uma das três capas, preencha os campos em português e inglês e salve. Use um identificador exclusivo, com letras minúsculas e hífens, e conserve-o nas edições para que os links continuem funcionando. A data organiza automaticamente o acervo; a ordem manual da lista não interfere mais na página. As categorias são tradição (tradition), símbolos (symbols) e reflexões (notes). A autora também pode editar respostas em **Perguntas e respostas**.
+Use **Área da autora** no rodapé para entrar no Pages CMS. Em **Caderno · artigos**, acrescente um item, informe a data de publicação, envie uma imagem nova de capa (ou escolha uma das três ilustrações clássicas), preencha os campos em português e inglês e salve. Use um identificador exclusivo, com letras minúsculas e hífens, e conserve-o nas edições para que os links continuem funcionando. A data organiza automaticamente o acervo; a ordem manual da lista não interfere mais na página. As categorias são tradição (tradition), símbolos (symbols) e reflexões (notes). A autora também pode editar respostas em **Perguntas e respostas**.
+
+Para uma capa inédita, use **Imagem nova de capa** dentro do próprio artigo. No celular, toque em selecionar/enviar e escolha a foto ou arte na galeria. O arquivo é salvo em `assets/uploads` e passa a aparecer na biblioteca **Imagens do caderno**, podendo ser reutilizado em outros textos. Formatos aceitos: JPG, JPEG, PNG, WebP e AVIF. Se a imagem nova ficar vazia, o site usa a **Ilustração clássica** selecionada.
 
 Os campos de texto aceitam texto simples. Uma linha em branco separa os parágrafos. Os visitantes podem buscar palavras no acervo, filtrar por categoria, alternar entre textos mais recentes e mais antigos e carregar novos grupos de artigos sem perder os anteriores. Cada artigo mantém um endereço próprio que pode ser compartilhado. A escolha de idioma acompanha o link quando feita pelo seletor PT/EN.
 
